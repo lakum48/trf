@@ -1,0 +1,19 @@
+@host = http://localhost:5019
+
+### Список (нужен Origin из TrustedOrigins для CORS)
+GET {{host}}/api/items
+Origin: http://localhost:5019
+
+### Режим приложения
+GET {{host}}/api/mode
+Origin: http://localhost:5019
+
+### Создать элемент
+POST {{host}}/api/items
+Origin: http://localhost:5019
+Content-Type: application/json
+
+{
+  "name": "Практика 3",
+  "price": 10.5
+}

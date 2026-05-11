@@ -1,0 +1,13 @@
+@host = http://localhost:5020
+
+### Swagger UI
+# Открой в браузере: {{host}}/swagger
+
+### OpenAPI JSON
+GET {{host}}/swagger/v1/swagger.json
+
+### Health
+GET {{host}}/health
+
+### Служебный info
+GET {{host}}/api/info

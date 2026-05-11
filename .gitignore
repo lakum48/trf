@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+_task_extract.txt
+_task2_template/
+_task3_template/

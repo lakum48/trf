@@ -1,0 +1,9 @@
+{
+  "solution": {
+    "path": "Task1Framework.sln",
+    "projects": [
+      "Pr2.ModulesAndDi\\Pr2.ModulesAndDi.csproj",
+      "Pr2.ModulesAndDi.Tests\\Pr2.ModulesAndDi.Tests.csproj"
+    ]
+  }
+}

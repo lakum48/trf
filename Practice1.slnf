@@ -1,0 +1,9 @@
+{
+  "solution": {
+    "path": "Task1Framework.sln",
+    "projects": [
+      "Task1Framework\\Task1Framework.csproj",
+      "Task1Framework.Tests\\Task1Framework.Tests.csproj"
+    ]
+  }
+}

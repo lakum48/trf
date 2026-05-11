@@ -1,0 +1,31 @@
+@host = http://localhost:5018
+
+### Список (GET)
+GET {{host}}/api/items
+
+### Список с сортировкой и фильтром
+GET {{host}}/api/items?sortBy=hours&order=desc&minHours=0
+
+### Один элемент (подставь свой guid из списка или из ответа POST)
+GET {{host}}/api/items/00000000-0000-4000-8000-000000000001
+
+### Создать (POST)
+POST {{host}}/api/items
+Content-Type: application/json
+
+{
+  "title": "Задача из .http",
+  "estimatedHours": 1.5
+}
+
+### Ошибка: несуществующий id
+GET {{host}}/api/items/ffffffff-ffff-ffff-ffff-ffffffffffff
+
+### Ошибка: невалидные данные
+POST {{host}}/api/items
+Content-Type: application/json
+
+{
+  "title": "",
+  "estimatedHours": -1
+}

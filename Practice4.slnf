@@ -1,0 +1,9 @@
+{
+  "solution": {
+    "path": "Task1Framework.sln",
+    "projects": [
+      "Pr4.WebDiagnostics\\Pr4.WebDiagnostics.csproj",
+      "Pr4.WebDiagnostics.Tests\\Pr4.WebDiagnostics.Tests.csproj"
+    ]
+  }
+}
